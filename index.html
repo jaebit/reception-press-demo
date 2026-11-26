@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="description" content="Try Reception Press free in your browser with up to four guests. Print folded wedding place cards, catering meal counts, and last-minute replacements from one guest list."><meta property="og:title" content="Reception Press · Free 4-guest live demo"><meta property="og:description" content="Paste up to four guests in your browser—nothing is uploaded. Test folded place cards, kitchen meal totals, and last-minute card replacements."><meta property="og:type" content="website"><title>Reception Press · Free 4-guest live demo</title>
+<style>*{box-sizing:border-box} :root{color-scheme:light;--ink:#243d35;--muted:#59645b;--line:#d2d4c8;--paper:#faf9f5;--serif:"Baskerville","Iowan Old Style",Georgia,serif;--sans:"Helvetica Neue",Arial,sans-serif}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--sans)}.bar,main{max-width:1180px;margin:auto}.bar{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:20px 5%}.brand{font:bold 22px var(--serif)}.mark{font-size:32px;vertical-align:middle}.edition,.eyebrow,.micro,.face-table{font:600 10px/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase}.edition,.eyebrow{color:var(--muted)}main{padding:32px 5% 50px}.intro{margin-bottom:26px}.intro p{margin:6px 0}.intro h1{font:normal clamp(40px,6vw,64px)/1.05 var(--serif);letter-spacing:-.045em;margin:7px 0 12px}.intro p:last-child{max-width:660px;color:var(--muted)}.desk{display:grid;grid-template-columns:minmax(290px, .92fr) minmax(330px,1.08fr);gap:clamp(24px,5vw,76px)}h2{font:normal 29px/1.2 var(--serif);margin:0}.panel,.right{border-top:2px solid var(--ink);padding-top:16px}.panel p,.controls p{font-size:14px}.panel p{margin:8px 0 18px}.hint,.proofHead span{color:var(--muted)}label{display:block;font-weight:650;font-size:13px;margin:14px 0 5px}input,textarea,select{font:inherit;color:inherit}input:not([type=checkbox]),select,textarea{width:100%;border:1px solid #a7afa2;border-radius:4px;background:white;padding:9px 11px;font-size:15px}textarea{height:148px;resize:vertical;font:13px/1.5 ui-monospace,monospace}.actions,.pair,.proofHead{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.pair>div{flex:1}.actions{margin:10px 0}.proofHead{justify-content:space-between;margin-bottom:16px}.proofHead span{font-size:12px}.actions button,.file{font:600 14px var(--sans);cursor:pointer;border-radius:4px;padding:12px 15px;line-height:1.2}button{font:inherit}button:not(.secondary,.link){background:var(--ink);color:white;border:1px solid var(--ink)}.secondary{background:white;color:var(--ink);border:1px solid #9aa697}.link{background:transparent;color:var(--ink);border:0;text-decoration:underline}.file{position:relative;margin:0}.file input{position:absolute;inset:0;opacity:0;cursor:pointer}.file:focus-within,:focus-visible{outline:3px solid #aa6f27;outline-offset:2px}button:disabled{opacity:.48;cursor:default}#confirmBox{margin:8px 0}#status.error{color:#8e291e}.stage{padding:27px 10px;background:repeating-linear-gradient(0deg,#e5e7dc 0 1px,#e9ebe1 1px 3px);border:1px solid #d4d8cc;min-height:235px;display:grid;place-items:center}.stage .face{box-shadow:0 6px 16px #28352826;width:min(3.5in,100%);height:2in}.stage #proof{width:min(3.5in,100%)}.controls select{max-width:100%}.face{--card-ink:#254e40;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative;background:white;color:var(--card-ink);height:2in;width:3.5in;padding:0.16in .21in;overflow-wrap:anywhere}.face:before{content:"";position:absolute;inset:.09in;border:1px solid #90a394;pointer-events:none}.face-table{letter-spacing:.13em;font-size:8pt;max-width:100%}.flourish{font:17pt/.95 var(--serif);margin:.04in 0 .02in}.guest-name{font:normal 21pt/1.04 var(--serif);margin:.035in 0 .065in;max-width:100%}.guest-name.medium{font-size:17pt}.guest-name.long{font-size:14pt}.meal-label{font:600 10pt/1.15 var(--sans);max-width:100%}.classic{--card-ink:#282626}.classic:before{border-color:#4e4945;border-style:double;border-width:3px}.classic .flourish{font-size:13pt}.classic .guest-name{font-style:italic}.back{transform:rotate(180deg)}.back .guest-name{font-size:13pt}.back .meal-label{font:normal 18pt/1.1 var(--serif)}#sheets{display:none}[hidden]{display:none!important}
+.revision{border-block:1px solid var(--line);padding:12px 0;margin:18px 0}.revision summary{cursor:pointer;font-weight:650}.revision ul{max-height:9em;overflow:auto;font-size:13px}.revision button.secondary{padding:9px 12px;border-radius:4px;cursor:pointer}
+@media(max-width:760px){.desk{grid-template-columns:1fr}.intro{margin-bottom:16px}.bar,main{padding-left:5vw;padding-right:5vw}.edition{letter-spacing:.08em}.stage{padding:20px 8px}}
+@media print{
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html,body{padding:0;margin:0;background:white;color:#222}
+.bar,#studio{display:none!important}#sheets{display:block}
+.card-page{position:relative;break-after:page;display:grid;align-content:center;justify-content:center;grid-template-columns:repeat(2,3.5in);grid-template-rows:repeat(2,4in);height:10.98in}
+.a4 .card-page{height:296.6mm}.card-page:last-child{break-after:auto}
+.tent{width:3.5in;height:4in;position:relative;}.tent:after{content:"";position:absolute;inset:0;border:.5pt solid #999;pointer-events:none}.tent .front{border-top:.5pt dashed #aaa}.sheet-meta{position:absolute;bottom:.35in;left:0;right:0;text-align:center;font:8pt var(--sans);color:#555}
+.staff-doc{font:10pt/1.35 var(--sans);overflow-wrap:anywhere}.staff-doc h1{font:normal 29pt/1.1 var(--serif);margin:5pt 0}.staff-doc h2{font:bold 16pt/1.2 var(--serif);margin:15pt 0 5pt;break-after:avoid}.staff-doc p{margin:5pt 0}.staff-doc .overline{font:bold 9pt var(--sans);letter-spacing:.12em;text-transform:uppercase}.staff-doc table{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:4pt}.staff-doc th,.staff-doc td{padding:5pt;text-align:left;vertical-align:top;border-bottom:.5pt solid #ccd2ca}.staff-doc th{background:#e9eee8}.staff-doc tr{break-inside:avoid}.staff-doc thead{display:table-header-group}.staff-doc caption{text-align:left;caption-side:top;break-after:avoid;font:bold 13pt var(--serif);margin-top:10pt}.staff-doc .note{width:39%}.staff-doc .table-block{margin-top:9pt}.staff-doc .counts{break-after:avoid}
+}
+
+.bar-meta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:flex-end}.cta{display:inline-block;background:var(--ink);color:white;text-decoration:none;font:600 13px var(--sans);padding:9px 14px;border-radius:4px;white-space:nowrap}.cta:hover{opacity:.92}.demo-banner{margin-top:28px;padding:18px 20px;border:1px solid var(--line);background:#f3f4ec;border-radius:4px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.demo-banner p{margin:4px 0 0;font-size:14px;color:var(--muted);max-width:640px}.demo-banner strong{font:600 15px var(--sans);color:var(--ink)}.demo-links{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.demo-links a.link{font:600 13px var(--sans);color:var(--ink)}</style><style id="paperSize"></style></head>
+<body>
+<header class="bar"><div class="brand"><span class="mark" aria-hidden="true">❧</span> Reception Press</div><div class="bar-meta"><span class="edition">Free 4-guest live demo</span><a class="cta" href="https://7039284306403.gumroad.com/l/jyrtmu" target="_blank" rel="noopener">Get full kit · $12</a></div></header>
+<main id="studio">
+<section class="intro"><p class="eyebrow">Live browser demo · No sign-up</p><h1>Try a table for four</h1><p>Paste up to four guests right in this tab—your list stays on this device and is never uploaded. Print folded place cards, kitchen meal counts, and last-minute replacements. The $12 offline kit handles up to 400 guests per event across unlimited client weddings.</p></section>
+<div class="desk"><div class="panel">
+<h2>Guest list</h2><p id="format">Paste confirmed guests from a spreadsheet, including the header row. Use <b>Name, Table, Meal</b> and an optional <b>Note</b> for staff.</p>
+<label for="data">Guest data</label><textarea id="data" aria-describedby="format" spellcheck="false" placeholder="Name,Table,Meal,Note"></textarea>
+<div class="actions small"><label class="secondary file">Import CSV<input id="file" type="file" accept=".csv,.tsv,.txt,text/csv"></label><button id="sample" class="link">Use sample list</button></div>
+<label for="event">Event name</label><input id="event" maxlength="56" placeholder="Wedding reception" value="Wedding reception">
+<div class="pair"><div><label for="paper">Paper</label><select id="paper"><option value="Letter">US Letter</option><option>A4</option></select></div><div><label for="theme">Card design</label><select id="theme"><option value="vine">Garden ink</option><option value="classic">Black tie</option></select></div></div>
+<details class="revision" open><summary>Reprint last-minute changes</summary><p>Choose the CSV used for the last print run. Compare it with the guest list above to see which cards to replace.</p>
+<div class="actions"><label class="secondary file">Choose previous CSV<input id="baselineFile" type="file" accept=".csv,.tsv,.txt,text/csv"></label><button id="demoRevision" class="secondary" type="button">Try a sample change</button><button id="resetBase" class="link" hidden>Clear comparison</button></div><p id="delta" aria-live="polite"></p><ul id="removals"></ul><button id="replacement" class="secondary" disabled>Print changed cards</button></details>
+<p class="hint">Work stays on this device. Keep your source spreadsheet to reopen or revise the list.</p>
+</div>
+<div class="right"><div class="proofHead"><h2>Card proof</h2><span id="proofCount"></span></div>
+<div class="stage"><div id="proof"></div></div>
+<div class="controls"><label for="filter">Cards to print</label><select id="filter"><option value="">All tables</option></select>
+<p id="status" role="status" aria-live="polite"></p>
+<button class="secondary" id="useExisting" hidden>Keep the displayed list</button>
+<label id="confirmBox" hidden><input type="checkbox" id="confirm"> I checked the repeated names listed above.</label>
+<div class="actions"><button id="cards">Print place cards</button><button class="secondary" id="staff">Print full service sheet</button></div>
+<p class="hint">Choose “Save as PDF” or a printer. Use 100% scale, single-sided, with browser headers and footers off. Staff notes appear only on the service sheet.</p>
+</div></div></div><aside class="demo-banner" aria-label="Full edition"><div><strong>Need up to 400 guests per event?</strong><p>Pay US$12 once for the offline desktop kit. Reuse it across unlimited client weddings—no per-event fee, no subscription, and no 15-day project expiry.</p></div><div class="demo-links"><a class="cta" href="https://7039284306403.gumroad.com/l/jyrtmu" target="_blank" rel="noopener">Get full 400-guest kit ($12)</a><a class="link" href="https://7039284306403.gumroad.com/l/wvodwf" target="_blank" rel="noopener">Download offline 4-guest ZIP ($0)</a></div></aside></main>
+<div id="sheets"></div><script>/* The MIT License (MIT)
+
+Copyright (c) 2015 Matthew Holt
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+ */
+/* @license
+Papa Parse
+v5.5.3
+https://github.com/mholt/PapaParse
+License: MIT
+*/
+((e,t)=>{"function"==typeof define&&define.amd?define([],t):"object"==typeof module&&"undefined"!=typeof exports?module.exports=t():e.Papa=t()})(this,function r(){var n="undefined"!=typeof self?self:"undefined"!=typeof window?window:void 0!==n?n:{};var d,s=!n.document&&!!n.postMessage,a=n.IS_PAPA_WORKER||!1,o={},h=0,v={};function u(e){this._handle=null,this._finished=!1,this._completed=!1,this._halted=!1,this._input=null,this._baseIndex=0,this._partialLine="",this._rowCount=0,this._start=0,this._nextChunk=null,this.isFirstChunk=!0,this._completeResults={data:[],errors:[],meta:{}},function(e){var t=b(e);t.chunkSize=parseInt(t.chunkSize),e.step||e.chunk||(t.chunkSize=null);this._handle=new i(t),(this._handle.streamer=this)._config=t}.call(this,e),this.parseChunk=function(t,e){var i=parseInt(this._config.skipFirstNLines)||0;if(this.isFirstChunk&&0<i){let e=this._config.newline;e||(r=this._config.quoteChar||'"',e=this._handle.guessLineEndings(t,r)),t=[...t.split(e).slice(i)].join(e)}this.isFirstChunk&&U(this._config.beforeFirstChunk)&&void 0!==(r=this._config.beforeFirstChunk(t))&&(t=r),this.isFirstChunk=!1,this._halted=!1;var i=this._partialLine+t,r=(this._partialLine="",this._handle.parse(i,this._baseIndex,!this._finished));if(!this._handle.paused()&&!this._handle.aborted()){t=r.meta.cursor,i=(this._finished||(this._partialLine=i.substring(t-this._baseIndex),this._baseIndex=t),r&&r.data&&(this._rowCount+=r.data.length),this._finished||this._config.preview&&this._rowCount>=this._config.preview);if(a)n.postMessage({results:r,workerId:v.WORKER_ID,finished:i});else if(U(this._config.chunk)&&!e){if(this._config.chunk(r,this._handle),this._handle.paused()||this._handle.aborted())return void(this._halted=!0);this._completeResults=r=void 0}return this._config.step||this._config.chunk||(this._completeResults.data=this._completeResults.data.concat(r.data),this._completeResults.errors=this._completeResults.errors.concat(r.errors),this._completeResults.meta=r.meta),this._completed||!i||!U(this._config.complete)||r&&r.meta.aborted||(this._config.complete(this._completeResults,this._input),this._completed=!0),i||r&&r.meta.paused||this._nextChunk(),r}this._halted=!0},this._sendError=function(e){U(this._config.error)?this._config.error(e):a&&this._config.error&&n.postMessage({workerId:v.WORKER_ID,error:e,finished:!1})}}function f(e){var r;(e=e||{}).chunkSize||(e.chunkSize=v.RemoteChunkSize),u.call(this,e),this._nextChunk=s?function(){this._readChunk(),this._chunkLoaded()}:function(){this._readChunk()},this.stream=function(e){this._input=e,this._nextChunk()},this._readChunk=function(){if(this._finished)this._chunkLoaded();else{if(r=new XMLHttpRequest,this._config.withCredentials&&(r.withCredentials=this._config.withCredentials),s||(r.onload=y(this._chunkLoaded,this),r.onerror=y(this._chunkError,this)),r.open(this._config.downloadRequestBody?"POST":"GET",this._input,!s),this._config.downloadRequestHeaders){var e,t=this._config.downloadRequestHeaders;for(e in t)r.setRequestHeader(e,t[e])}var i;this._config.chunkSize&&(i=this._start+this._config.chunkSize-1,r.setRequestHeader("Range","bytes="+this._start+"-"+i));try{r.send(this._config.downloadRequestBody)}catch(e){this._chunkError(e.message)}s&&0===r.status&&this._chunkError()}},this._chunkLoaded=function(){4===r.readyState&&(r.status<200||400<=r.status?this._chunkError():(this._start+=this._config.chunkSize||r.responseText.length,this._finished=!this._config.chunkSize||this._start>=(e=>null!==(e=e.getResponseHeader("Content-Range"))?parseInt(e.substring(e.lastIndexOf("/")+1)):-1)(r),this.parseChunk(r.responseText)))},this._chunkError=function(e){e=r.statusText||e;this._sendError(new Error(e))}}function l(e){(e=e||{}).chunkSize||(e.chunkSize=v.LocalChunkSize),u.call(this,e);var i,r,n="undefined"!=typeof FileReader;this.stream=function(e){this._input=e,r=e.slice||e.webkitSlice||e.mozSlice,n?((i=new FileReader).onload=y(this._chunkLoaded,this),i.onerror=y(this._chunkError,this)):i=new FileReaderSync,this._nextChunk()},this._nextChunk=function(){this._finished||this._config.preview&&!(this._rowCount<this._config.preview)||this._readChunk()},this._readChunk=function(){var e=this._input,t=(this._config.chunkSize&&(t=Math.min(this._start+this._config.chunkSize,this._input.size),e=r.call(e,this._start,t)),i.readAsText(e,this._config.encoding));n||this._chunkLoaded({target:{result:t}})},this._chunkLoaded=function(e){this._start+=this._config.chunkSize,this._finished=!this._config.chunkSize||this._start>=this._input.size,this.parseChunk(e.target.result)},this._chunkError=function(){this._sendError(i.error)}}function c(e){var i;u.call(this,e=e||{}),this.stream=function(e){return i=e,this._nextChunk()},this._nextChunk=function(){var e,t;if(!this._finished)return e=this._config.chunkSize,i=e?(t=i.substring(0,e),i.substring(e)):(t=i,""),this._finished=!i,this.parseChunk(t)}}function p(e){u.call(this,e=e||{});var t=[],i=!0,r=!1;this.pause=function(){u.prototype.pause.apply(this,arguments),this._input.pause()},this.resume=function(){u.prototype.resume.apply(this,arguments),this._input.resume()},this.stream=function(e){this._input=e,this._input.on("data",this._streamData),this._input.on("end",this._streamEnd),this._input.on("error",this._streamError)},this._checkIsFinished=function(){r&&1===t.length&&(this._finished=!0)},this._nextChunk=function(){this._checkIsFinished(),t.length?this.parseChunk(t.shift()):i=!0},this._streamData=y(function(e){try{t.push("string"==typeof e?e:e.toString(this._config.encoding)),i&&(i=!1,this._checkIsFinished(),this.parseChunk(t.shift()))}catch(e){this._streamError(e)}},this),this._streamError=y(function(e){this._streamCleanUp(),this._sendError(e)},this),this._streamEnd=y(function(){this._streamCleanUp(),r=!0,this._streamData("")},this),this._streamCleanUp=y(function(){this._input.removeListener("data",this._streamData),this._input.removeListener("end",this._streamEnd),this._input.removeListener("error",this._streamError)},this)}function i(m){var n,s,a,t,o=Math.pow(2,53),h=-o,u=/^\s*-?(\d+\.?|\.\d+|\d+\.\d+)([eE][-+]?\d+)?\s*$/,d=/^((\d{4}-[01]\d-[0-3]\dT[0-2]\d:[0-5]\d:[0-5]\d\.\d+([+-][0-2]\d:[0-5]\d|Z))|(\d{4}-[01]\d-[0-3]\dT[0-2]\d:[0-5]\d:[0-5]\d([+-][0-2]\d:[0-5]\d|Z))|(\d{4}-[01]\d-[0-3]\dT[0-2]\d:[0-5]\d([+-][0-2]\d:[0-5]\d|Z)))$/,i=this,r=0,f=0,l=!1,e=!1,c=[],p={data:[],errors:[],meta:{}};function y(e){return"greedy"===m.skipEmptyLines?""===e.join("").trim():1===e.length&&0===e[0].length}function g(){if(p&&a&&(k("Delimiter","UndetectableDelimiter","Unable to auto-detect delimiting character; defaulted to '"+v.DefaultDelimiter+"'"),a=!1),m.skipEmptyLines&&(p.data=p.data.filter(function(e){return!y(e)})),_()){if(p)if(Array.isArray(p.data[0])){for(var e=0;_()&&e<p.data.length;e++)p.data[e].forEach(t);p.data.splice(0,1)}else p.data.forEach(t);function t(e,t){U(m.transformHeader)&&(e=m.transformHeader(e,t)),c.push(e)}}function i(e,t){for(var i=m.header?{}:[],r=0;r<e.length;r++){var n=r,s=e[r],s=((e,t)=>(e=>(m.dynamicTypingFunction&&void 0===m.dynamicTyping[e]&&(m.dynamicTyping[e]=m.dynamicTypingFunction(e)),!0===(m.dynamicTyping[e]||m.dynamicTyping)))(e)?"true"===t||"TRUE"===t||"false"!==t&&"FALSE"!==t&&((e=>{if(u.test(e)){e=parseFloat(e);if(h<e&&e<o)return 1}})(t)?parseFloat(t):d.test(t)?new Date(t):""===t?null:t):t)(n=m.header?r>=c.length?"__parsed_extra":c[r]:n,s=m.transform?m.transform(s,n):s);"__parsed_extra"===n?(i[n]=i[n]||[],i[n].push(s)):i[n]=s}return m.header&&(r>c.length?k("FieldMismatch","TooManyFields","Too many fields: expected "+c.length+" fields but parsed "+r,f+t):r<c.length&&k("FieldMismatch","TooFewFields","Too few fields: expected "+c.length+" fields but parsed "+r,f+t)),i}var r;p&&(m.header||m.dynamicTyping||m.transform)&&(r=1,!p.data.length||Array.isArray(p.data[0])?(p.data=p.data.map(i),r=p.data.length):p.data=i(p.data,0),m.header&&p.meta&&(p.meta.fields=c),f+=r)}function _(){return m.header&&0===c.length}function k(e,t,i,r){e={type:e,code:t,message:i};void 0!==r&&(e.row=r),p.errors.push(e)}U(m.step)&&(t=m.step,m.step=function(e){p=e,_()?g():(g(),0!==p.data.length&&(r+=e.data.length,m.preview&&r>m.preview?s.abort():(p.data=p.data[0],t(p,i))))}),this.parse=function(e,t,i){var r=m.quoteChar||'"',r=(m.newline||(m.newline=this.guessLineEndings(e,r)),a=!1,m.delimiter?U(m.delimiter)&&(m.delimiter=m.delimiter(e),p.meta.delimiter=m.delimiter):((r=((e,t,i,r,n)=>{var s,a,o,h;n=n||[",","\t","|",";",v.RECORD_SEP,v.UNIT_SEP];for(var u=0;u<n.length;u++){for(var d,f=n[u],l=0,c=0,p=0,g=(o=void 0,new E({comments:r,delimiter:f,newline:t,preview:10}).parse(e)),_=0;_<g.data.length;_++)i&&y(g.data[_])?p++:(d=g.data[_].length,c+=d,void 0===o?o=d:0<d&&(l+=Math.abs(d-o),o=d));0<g.data.length&&(c/=g.data.length-p),(void 0===a||l<=a)&&(void 0===h||h<c)&&1.99<c&&(a=l,s=f,h=c)}return{successful:!!(m.delimiter=s),bestDelimiter:s}})(e,m.newline,m.skipEmptyLines,m.comments,m.delimitersToGuess)).successful?m.delimiter=r.bestDelimiter:(a=!0,m.delimiter=v.DefaultDelimiter),p.meta.delimiter=m.delimiter),b(m));return m.preview&&m.header&&r.preview++,n=e,s=new E(r),p=s.parse(n,t,i),g(),l?{meta:{paused:!0}}:p||{meta:{paused:!1}}},this.paused=function(){return l},this.pause=function(){l=!0,s.abort(),n=U(m.chunk)?"":n.substring(s.getCharIndex())},this.resume=function(){i.streamer._halted?(l=!1,i.streamer.parseChunk(n,!0)):setTimeout(i.resume,3)},this.aborted=function(){return e},this.abort=function(){e=!0,s.abort(),p.meta.aborted=!0,U(m.complete)&&m.complete(p),n=""},this.guessLineEndings=function(e,t){e=e.substring(0,1048576);var t=new RegExp(P(t)+"([^]*?)"+P(t),"gm"),i=(e=e.replace(t,"")).split("\r"),t=e.split("\n"),e=1<t.length&&t[0].length<i[0].length;if(1===i.length||e)return"\n";for(var r=0,n=0;n<i.length;n++)"\n"===i[n][0]&&r++;return r>=i.length/2?"\r\n":"\r"}}function P(e){return e.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")}function E(C){var S=(C=C||{}).delimiter,O=C.newline,x=C.comments,I=C.step,A=C.preview,T=C.fastMode,D=null,L=!1,F=null==C.quoteChar?'"':C.quoteChar,j=F;if(void 0!==C.escapeChar&&(j=C.escapeChar),("string"!=typeof S||-1<v.BAD_DELIMITERS.indexOf(S))&&(S=","),x===S)throw new Error("Comment character same as delimiter");!0===x?x="#":("string"!=typeof x||-1<v.BAD_DELIMITERS.indexOf(x))&&(x=!1),"\n"!==O&&"\r"!==O&&"\r\n"!==O&&(O="\n");var z=0,M=!1;this.parse=function(i,t,r){if("string"!=typeof i)throw new Error("Input must be a string");var n=i.length,e=S.length,s=O.length,a=x.length,o=U(I),h=[],u=[],d=[],f=z=0;if(!i)return w();if(T||!1!==T&&-1===i.indexOf(F)){for(var l=i.split(O),c=0;c<l.length;c++){if(d=l[c],z+=d.length,c!==l.length-1)z+=O.length;else if(r)return w();if(!x||d.substring(0,a)!==x){if(o){if(h=[],k(d.split(S)),R(),M)return w()}else k(d.split(S));if(A&&A<=c)return h=h.slice(0,A),w(!0)}}return w()}for(var p=i.indexOf(S,z),g=i.indexOf(O,z),_=new RegExp(P(j)+P(F),"g"),m=i.indexOf(F,z);;)if(i[z]===F)for(m=z,z++;;){if(-1===(m=i.indexOf(F,m+1)))return r||u.push({type:"Quotes",code:"MissingQuotes",message:"Quoted field unterminated",row:h.length,index:z}),E();if(m===n-1)return E(i.substring(z,m).replace(_,F));if(F===j&&i[m+1]===j)m++;else if(F===j||0===m||i[m-1]!==j){-1!==p&&p<m+1&&(p=i.indexOf(S,m+1));var y=v(-1===(g=-1!==g&&g<m+1?i.indexOf(O,m+1):g)?p:Math.min(p,g));if(i.substr(m+1+y,e)===S){d.push(i.substring(z,m).replace(_,F)),i[z=m+1+y+e]!==F&&(m=i.indexOf(F,z)),p=i.indexOf(S,z),g=i.indexOf(O,z);break}y=v(g);if(i.substring(m+1+y,m+1+y+s)===O){if(d.push(i.substring(z,m).replace(_,F)),b(m+1+y+s),p=i.indexOf(S,z),m=i.indexOf(F,z),o&&(R(),M))return w();if(A&&h.length>=A)return w(!0);break}u.push({type:"Quotes",code:"InvalidQuotes",message:"Trailing quote on quoted field is malformed",row:h.length,index:z}),m++}}else if(x&&0===d.length&&i.substring(z,z+a)===x){if(-1===g)return w();z=g+s,g=i.indexOf(O,z),p=i.indexOf(S,z)}else if(-1!==p&&(p<g||-1===g))d.push(i.substring(z,p)),z=p+e,p=i.indexOf(S,z);else{if(-1===g)break;if(d.push(i.substring(z,g)),b(g+s),o&&(R(),M))return w();if(A&&h.length>=A)return w(!0)}return E();function k(e){h.push(e),f=z}function v(e){var t=0;return t=-1!==e&&(e=i.substring(m+1,e))&&""===e.trim()?e.length:t}function E(e){return r||(void 0===e&&(e=i.substring(z)),d.push(e),z=n,k(d),o&&R()),w()}function b(e){z=e,k(d),d=[],g=i.indexOf(O,z)}function w(e){if(C.header&&!t&&h.length&&!L){var s=h[0],a=Object.create(null),o=new Set(s);let n=!1;for(let r=0;r<s.length;r++){let i=s[r];if(a[i=U(C.transformHeader)?C.transformHeader(i,r):i]){let e,t=a[i];for(;e=i+"_"+t,t++,o.has(e););o.add(e),s[r]=e,a[i]++,n=!0,(D=null===D?{}:D)[e]=i}else a[i]=1,s[r]=i;o.add(i)}n&&console.warn("Duplicate headers found and renamed."),L=!0}return{data:h,errors:u,meta:{delimiter:S,linebreak:O,aborted:M,truncated:!!e,cursor:f+(t||0),renamedHeaders:D}}}function R(){I(w()),h=[],u=[]}},this.abort=function(){M=!0},this.getCharIndex=function(){return z}}function g(e){var t=e.data,i=o[t.workerId],r=!1;if(t.error)i.userError(t.error,t.file);else if(t.results&&t.results.data){var n={abort:function(){r=!0,_(t.workerId,{data:[],errors:[],meta:{aborted:!0}})},pause:m,resume:m};if(U(i.userStep)){for(var s=0;s<t.results.data.length&&(i.userStep({data:t.results.data[s],errors:t.results.errors,meta:t.results.meta},n),!r);s++);delete t.results}else U(i.userChunk)&&(i.userChunk(t.results,n,t.file),delete t.results)}t.finished&&!r&&_(t.workerId,t.results)}function _(e,t){var i=o[e];U(i.userComplete)&&i.userComplete(t),i.terminate(),delete o[e]}function m(){throw new Error("Not implemented.")}function b(e){if("object"!=typeof e||null===e)return e;var t,i=Array.isArray(e)?[]:{};for(t in e)i[t]=b(e[t]);return i}function y(e,t){return function(){e.apply(t,arguments)}}function U(e){return"function"==typeof e}return v.parse=function(e,t){var i=(t=t||{}).dynamicTyping||!1;U(i)&&(t.dynamicTypingFunction=i,i={});if(t.dynamicTyping=i,t.transform=!!U(t.transform)&&t.transform,!t.worker||!v.WORKERS_SUPPORTED)return i=null,v.NODE_STREAM_INPUT,"string"==typeof e?(e=(e=>65279!==e.charCodeAt(0)?e:e.slice(1))(e),i=new(t.download?f:c)(t)):!0===e.readable&&U(e.read)&&U(e.on)?i=new p(t):(n.File&&e instanceof File||e instanceof Object)&&(i=new l(t)),i.stream(e);(i=(()=>{var e;return!!v.WORKERS_SUPPORTED&&(e=(()=>{var e=n.URL||n.webkitURL||null,t=r.toString();return v.BLOB_URL||(v.BLOB_URL=e.createObjectURL(new Blob(["var global = (function() { if (typeof self !== 'undefined') { return self; } if (typeof window !== 'undefined') { return window; } if (typeof global !== 'undefined') { return global; } return {}; })(); global.IS_PAPA_WORKER=true; ","(",t,")();"],{type:"text/javascript"})))})(),(e=new n.Worker(e)).onmessage=g,e.id=h++,o[e.id]=e)})()).userStep=t.step,i.userChunk=t.chunk,i.userComplete=t.complete,i.userError=t.error,t.step=U(t.step),t.chunk=U(t.chunk),t.complete=U(t.complete),t.error=U(t.error),delete t.worker,i.postMessage({input:e,config:t,workerId:i.id})},v.unparse=function(e,t){var n=!1,_=!0,m=",",y="\r\n",s='"',a=s+s,i=!1,r=null,o=!1,h=((()=>{if("object"==typeof t){if("string"!=typeof t.delimiter||v.BAD_DELIMITERS.filter(function(e){return-1!==t.delimiter.indexOf(e)}).length||(m=t.delimiter),"boolean"!=typeof t.quotes&&"function"!=typeof t.quotes&&!Array.isArray(t.quotes)||(n=t.quotes),"boolean"!=typeof t.skipEmptyLines&&"string"!=typeof t.skipEmptyLines||(i=t.skipEmptyLines),"string"==typeof t.newline&&(y=t.newline),"string"==typeof t.quoteChar&&(s=t.quoteChar),"boolean"==typeof t.header&&(_=t.header),Array.isArray(t.columns)){if(0===t.columns.length)throw new Error("Option columns is empty");r=t.columns}void 0!==t.escapeChar&&(a=t.escapeChar+s),t.escapeFormulae instanceof RegExp?o=t.escapeFormulae:"boolean"==typeof t.escapeFormulae&&t.escapeFormulae&&(o=/^[=+\-@\t\r].*$/)}})(),new RegExp(P(s),"g"));"string"==typeof e&&(e=JSON.parse(e));if(Array.isArray(e)){if(!e.length||Array.isArray(e[0]))return u(null,e,i);if("object"==typeof e[0])return u(r||Object.keys(e[0]),e,i)}else if("object"==typeof e)return"string"==typeof e.data&&(e.data=JSON.parse(e.data)),Array.isArray(e.data)&&(e.fields||(e.fields=e.meta&&e.meta.fields||r),e.fields||(e.fields=Array.isArray(e.data[0])?e.fields:"object"==typeof e.data[0]?Object.keys(e.data[0]):[]),Array.isArray(e.data[0])||"object"==typeof e.data[0]||(e.data=[e.data])),u(e.fields||[],e.data||[],i);throw new Error("Unable to serialize unrecognized input");function u(e,t,i){var r="",n=("string"==typeof e&&(e=JSON.parse(e)),"string"==typeof t&&(t=JSON.parse(t)),Array.isArray(e)&&0<e.length),s=!Array.isArray(t[0]);if(n&&_){for(var a=0;a<e.length;a++)0<a&&(r+=m),r+=k(e[a],a);0<t.length&&(r+=y)}for(var o=0;o<t.length;o++){var h=(n?e:t[o]).length,u=!1,d=n?0===Object.keys(t[o]).length:0===t[o].length;if(i&&!n&&(u="greedy"===i?""===t[o].join("").trim():1===t[o].length&&0===t[o][0].length),"greedy"===i&&n){for(var f=[],l=0;l<h;l++){var c=s?e[l]:l;f.push(t[o][c])}u=""===f.join("").trim()}if(!u){for(var p=0;p<h;p++){0<p&&!d&&(r+=m);var g=n&&s?e[p]:p;r+=k(t[o][g],p)}o<t.length-1&&(!i||0<h&&!d)&&(r+=y)}}return r}function k(e,t){var i,r;return null==e?"":e.constructor===Date?JSON.stringify(e).slice(1,25):(r=!1,o&&"string"==typeof e&&o.test(e)&&(e="'"+e,r=!0),i=e.toString().replace(h,a),(r=r||!0===n||"function"==typeof n&&n(e,t)||Array.isArray(n)&&n[t]||((e,t)=>{for(var i=0;i<t.length;i++)if(-1<e.indexOf(t[i]))return!0;return!1})(i,v.BAD_DELIMITERS)||-1<i.indexOf(m)||" "===i.charAt(0)||" "===i.charAt(i.length-1))?s+i+s:i)}},v.RECORD_SEP=String.fromCharCode(30),v.UNIT_SEP=String.fromCharCode(31),v.BYTE_ORDER_MARK="\ufeff",v.BAD_DELIMITERS=["\r","\n",'"',v.BYTE_ORDER_MARK],v.WORKERS_SUPPORTED=!s&&!!n.Worker,v.NODE_STREAM_INPUT=1,v.LocalChunkSize=10485760,v.RemoteChunkSize=5242880,v.DefaultDelimiter=",",v.Parser=E,v.ParserHandle=i,v.NetworkStreamer=f,v.FileStreamer=l,v.StringStreamer=c,v.ReadableStreamStreamer=p,n.jQuery&&((d=n.jQuery).fn.parse=function(o){var i=o.config||{},h=[];return this.each(function(e){if(!("INPUT"===d(this).prop("tagName").toUpperCase()&&"file"===d(this).attr("type").toLowerCase()&&n.FileReader)||!this.files||0===this.files.length)return!0;for(var t=0;t<this.files.length;t++)h.push({file:this.files[t],inputElem:this,instanceConfig:d.extend({},i)})}),e(),this;function e(){if(0===h.length)U(o.complete)&&o.complete();else{var e,t,i,r,n=h[0];if(U(o.before)){var s=o.before(n.file,n.inputElem);if("object"==typeof s){if("abort"===s.action)return e="AbortError",t=n.file,i=n.inputElem,r=s.reason,void(U(o.error)&&o.error({name:e},t,i,r));if("skip"===s.action)return void u();"object"==typeof s.config&&(n.instanceConfig=d.extend(n.instanceConfig,s.config))}else if("skip"===s)return void u()}var a=n.instanceConfig.complete;n.instanceConfig.complete=function(e){U(a)&&a(e,n.file,n.inputElem),u()},v.parse(n.file,n.instanceConfig)}}function u(){h.splice(0,1),e()}}),a&&(n.onmessage=function(e){e=e.data;void 0===v.WORKER_ID&&e&&(v.WORKER_ID=e.workerId);"string"==typeof e.input?n.postMessage({workerId:v.WORKER_ID,results:v.parse(e.input,e.config),finished:!0}):(n.File&&e.input instanceof File||e.input instanceof Object)&&(e=v.parse(e.input,e.config))&&n.postMessage({workerId:v.WORKER_ID,results:e,finished:!0})}),(f.prototype=Object.create(u.prototype)).constructor=f,(l.prototype=Object.create(u.prototype)).constructor=l,(c.prototype=Object.create(c.prototype)).constructor=c,(p.prototype=Object.create(u.prototype)).constructor=p,v});</script><script>/* global Papa */
+"use strict";
+const GuestList = (() => {
+  const maxGuests = 4;
+  const fields = ["name", "table", "meal", "note"];
+  const limits = {name: 52, table: 22, meal: 32, note: 180};
+
+  function parse(source) {
+    if (!source.trim()) throw new Error("Paste your guest list or choose a CSV file.");
+    if (source.length > 400000) throw new Error("Use a list under 400 KB of text.");
+    const input = source.replace(/^\uFEFF/, "");
+    const firstLine = input.split(/\r\n|\n|\r/, 1)[0];
+    const delimiter = firstLine.includes("\t") ? "\t" : firstLine.includes(";") && !firstLine.includes(",") ? ";" : ",";
+    const result = Papa.parse(input, {delimiter, skipEmptyLines: "greedy"});
+    if (result.errors.length) throw new Error("Check the quotation marks in your data. " + result.errors[0].message);
+    const [header, ...rows] = result.data;
+    const columns = (header || []).map(s => s.trim().toLowerCase());
+    if (!fields.slice(0, 3).every(f => columns.includes(f)))
+      throw new Error("Include a header row with Name, Table and Meal. Add Note for staff instructions.");
+    if (new Set(columns).size !== columns.length || columns.some(f => !fields.includes(f)))
+      throw new Error("Use each of Name, Table, Meal and optional Note only once. Copy only these columns for confirmed guests.");
+    if (!rows.length || rows.length > maxGuests) throw new Error("Include between 1 and " + maxGuests + " confirmed guests.");
+    const seen = new Set();
+    const repeats = [];
+    const guests = rows.map((row, i) => {
+      if (row.length !== columns.length) throw new Error("Record " + (i + 2) + " has the wrong number of cells. Enclose commas in double quotes in CSV files.");
+      const guest = {note: ""};
+      columns.forEach((f, j) => {
+        const value = row[j].trim().replace(/\s+/gu, " ");
+        if (!value && f !== "note") throw new Error("Record " + (i + 2) + " is missing " + f + ".");
+        if (Array.from(value).length > limits[f]) throw new Error("Record " + (i + 2) + " exceeds " + limits[f] + " characters for " + f + ".");
+        guest[f] = value;
+      });
+      const identity = JSON.stringify([guest.table.toLowerCase(), guest.name.toLowerCase()]);
+      if (seen.has(identity)) repeats.push(i + 2);
+      seen.add(identity);
+      return guest;
+    });
+    return {guests, repeats};
+  }
+
+  function groupBy(list, field) {
+    const groups = new Map();
+    for (const guest of list) {
+      const key = guest[field];
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(guest);
+    }
+    return [...groups].sort(([a], [b]) => a.localeCompare(b, "en", {numeric: true}));
+  }
+  // Compare printed faces as a multiset. Two guests can legitimately share a name.
+  function unmatched(list, against) {
+    const key = guest => JSON.stringify([guest.name, guest.table, guest.meal]);
+    const remaining = new Map();
+    for (const guest of against) remaining.set(key(guest), (remaining.get(key(guest)) || 0) + 1);
+    return list.filter(guest => {
+      const id = key(guest), count = remaining.get(id) || 0;
+      if (!count) return true;
+      remaining.set(id, count - 1);
+      return false;
+    });
+  }
+  return {parse, groupBy, unmatched};
+})();
+if (typeof module !== "undefined" && module.exports) module.exports = GuestList;
+
+</script><script>/* global GuestList */
+"use strict";
+const sampleData = "Name,Table,Meal,Note\nClara Bennett,1,Herb chicken,\nElliot Park,1,Wild mushroom,\nAmara Lewis,1,Roast salmon,\nJules Martin,1,Herb chicken,\n";
+const $ = id => document.getElementById(id);
+const esc = value => String(value).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const tableName = t => /^\d+$/.test(t) ? "Table " + t : t;
+const title = () => $("event").value.trim() || "Wedding reception";
+let prior = null, priorName = "", priorRequest = 0, changed = [];
+let importError = "";
+let list = [], repeats = [], printMode = null, importId = 0;
+function face(g, back = false) {
+  const nameSize = g.name.length > 30 ? "long" : g.name.length > 17 ? "medium" : "";
+  return '<div class="face '+$("theme").value+(back?' back':' front')+'"><div class="face-table">'+esc(tableName(g.table))+'</div><div class="flourish" aria-hidden="true">'+($("theme").value === "vine" ? "❧" : "◇")+'</div>'+
+    (back ? '<div class="meal-label">'+esc(g.meal)+'</div><div class="guest-name '+nameSize+'">'+esc(g.name)+'</div>' : '<div class="guest-name '+nameSize+'">'+esc(g.name)+'</div><div class="meal-label">'+esc(g.meal)+'</div>')+'</div>';
+}
+function selected() { return $("filter").value ? list.filter(g => g.table === $("filter").value) : GuestList.groupBy(list,"table").flatMap(([, group]) => group); }
+function counts(list) { return GuestList.groupBy(list,"meal").map(([meal,people]) => esc(meal)+" × "+people.length).join(" &nbsp; · &nbsp; "); }
+function updateComparison() {
+  const valid = prior && list.length;
+  changed = valid ? GuestList.unmatched(list,prior) : [];
+  const remove = valid ? GuestList.unmatched(prior,list) : [];
+  $("replacement").disabled = $("cards").disabled || !changed.length;
+  $("resetBase").hidden = !prior;
+  $("delta").textContent = !prior ? "" : !valid ? "Fix the current list to compare." :
+    priorName + " → current list: " + changed.length + " to print, " + remove.length + " old cards to pull. Print the full service sheet again after changes to staff notes.";
+  $("removals").replaceChildren(...remove.map(g => {
+    const item = document.createElement("li");
+    item.textContent = "Pull: " + g.name + " · " + tableName(g.table) + " · " + g.meal;
+    return item;
+  }));
+}
+function clearPrior() {
+  priorRequest++; prior=null; priorName=""; updateComparison();
+}
+$("resetBase").onclick=clearPrior;
+$("baselineFile").onchange=async e=>{
+  const file=e.target.files[0]; if (!file) return;
+  clearPrior();
+  const id=priorRequest; e.target.value="";
+  try {
+    if(file.size>400000) throw new Error("Use a file smaller than 400 KB.");
+    const content=await file.text(); if(id!==priorRequest) return;
+    if(content.includes("\uFFFD")) throw new Error("Use UTF-8 encoding.");
+    prior=GuestList.parse(content).guests; priorName=file.name; updateComparison();
+  } catch(error) { $("delta").textContent="Previous list could not be loaded. "+error.message; }
+};
+function refresh(message) {
+  const previous = $("filter").value;
+  let error;
+  try { ({guests:list,repeats}=GuestList.parse($("data").value)); } catch(e) { error=e.message; list=[]; repeats=[]; }
+  const groups = GuestList.groupBy(list,"table");
+  $("filter").replaceChildren(new Option("All tables",""),...groups.map(([key])=>new Option(tableName(key),key)));
+  if (groups.some(([key])=>key === previous)) $("filter").value=previous;
+  $("filter").disabled=!list.length;
+  $("confirmBox").hidden=!repeats.length;
+  const sample = $("data").value.trim() === sampleData.trim();
+  const problem = Boolean(importError || (repeats.length && !$("confirm").checked));
+  $("useExisting").hidden=!importError || !list.length;
+  $("cards").disabled=$("staff").disabled=!list.length || !!problem;
+  $("status").className=error || problem ? "error":"";
+  $("status").textContent=importError || error || [message, sample ? "Sample list." : "", list.length+" guests across "+groups.length+" table"+(groups.length===1?"":"s")+".",repeats.length ? "Repeated guest at the same table in record(s) "+repeats.join(", ")+".":""].filter(Boolean).join(" ");
+  const batch=selected();
+  $("proof").innerHTML=batch.length ? face(batch[0]) : '<span>Enter a valid guest list to see a proof.</span>';
+  $("proofCount").textContent=batch.length ? batch.length+" card"+(batch.length===1?"":"s") : "";
+  updateComparison();
+}
+function staffSheet() {
+  const summary = GuestList.groupBy(list,"meal").map(([key,items])=>'<tr><td>'+esc(key)+'</td><td>'+items.length+'</td></tr>').join("");
+  const sections = GuestList.groupBy(list,"table").map(([key,people]) => '<section class="table-block"><p class="counts"><b>'+esc(tableName(key))+' portions</b> · '+counts(people)+'</p><table><thead><tr><th colspan="3">'+esc(tableName(key))+' · '+people.length+' guests</th></tr><tr><th>Guest</th><th>Entrée</th><th class="note">Staff note</th></tr></thead><tbody>'+people.map(g=>'<tr><td>'+esc(g.name)+'</td><td>'+esc(g.meal)+'</td><td>'+esc(g.note)+'</td></tr>').join("")+'</tbody></table></section>').join("");
+  return '<article class="staff-doc"><div class="overline">Catering team · service sheet</div><h1>'+esc(title())+'</h1><p>'+list.length+' guests · '+GuestList.groupBy(list,"table").length+' tables · Prepared '+esc(new Date().toLocaleString("en-US"))+'</p><h2>Kitchen totals</h2><table><thead><tr><th>Entrée</th><th>Portions</th></tr></thead><tbody>'+summary+'</tbody></table><h2>Table service</h2>'+sections+'</article>';
+}
+function cardPages(batch) {
+  const pages=[];
+  for(let i=0;i<batch.length;i+=4) {
+    const cards=batch.slice(i,i+4).map(g=>'<div class="tent">'+face(g,true)+face(g)+'</div>').join("");
+    pages.push('<section class="card-page">'+cards+'<div class="sheet-meta">'+esc(title())+' · '+(1+i/4)+' / '+Math.ceil(batch.length/4)+' · Cut solid outlines. Fold across the dotted center.</div></section>');
+  }
+  return pages.join("");
+}
+function prepare(mode) {
+  const paper=$("paper").value;
+  $("paperSize").textContent="@page {size: "+paper+" portrait; margin: "+(mode==="staff"?"0.55in":"0")+";}";
+  $("sheets").className=paper==="A4"?"a4":"";
+  $("sheets").innerHTML=$("cards").disabled ? "<p>Review the guest list before printing.</p>" : mode==="staff" ? staffSheet() : cardPages(mode==="changed" ? changed : selected());
+}
+function printOutput(mode) {
+  if ($("cards").disabled) return;
+  printMode=mode;
+  prepare(mode);
+  window.print();
+}
+window.addEventListener("beforeprint",()=>prepare(printMode || "cards"));
+window.addEventListener("afterprint",()=>{printMode=null;$("sheets").replaceChildren();});
+$("replacement").onclick=()=>printOutput("changed");
+$("cards").onclick=()=>printOutput("cards"); $("staff").onclick=()=>printOutput("staff");
+$("useExisting").onclick=()=>{importError="";refresh();};
+$("data").oninput=()=>{importId++;importError="";$("confirm").checked=false;refresh();};
+for (const id of ["theme","filter","confirm"]) $(id).onchange=()=>refresh();
+$("sample").onclick=()=>{
+  if ($("data").value.trim() && $("data").value!==sampleData && !window.confirm("Replace the current guest list with sample guests?")) return;
+  importId++; importError=""; clearPrior(); $("data").value=sampleData; $("confirm").checked=false; refresh();
+};
+$("file").onchange=async e=>{
+  const file=e.target.files[0]; if(!file) return;
+  const id=++importId; e.target.value="";
+  try {
+    if(file.size>400000) throw new Error("Choose a UTF-8 CSV or TSV smaller than 400 KB.");
+    const content=await file.text(); if(id!==importId) return;
+    if(content.includes("\uFFFD")) throw new Error("Export the spreadsheet as UTF-8 CSV before importing.");
+    GuestList.parse(content);
+    importError=""; $("data").value=content; $("confirm").checked=false; refresh("Imported "+file.name+".");
+  } catch(error) {
+    importError="Import failed. "+error.message+" Edit the displayed list, choose another file, or keep this list."; refresh();
+  }
+};
+$("data").value=sampleData; refresh();
+
+
+$("demoRevision").onclick=()=>{importId++;importError="";priorRequest++;prior=GuestList.parse(sampleData).guests;priorName="Printed batch (sample)";$("data").value=sampleData.replace("Clara Bennett,1,Herb chicken","Clara Bennett,2,Roast salmon");$("confirm").checked=false;refresh("Simulated a last-minute meal and table change.");};</script></body></html>
